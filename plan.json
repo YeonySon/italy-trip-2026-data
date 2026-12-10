@@ -337,6 +337,12 @@
      ]
     },
     {
+     "id": "i19",
+     "time": "12:30",
+     "text": "피사 도착 후 맥도날드",
+     "tags": []
+    },
+    {
      "id": "i1a",
      "time": "13:00",
      "text": "성탄 점심. 이탈리아는 성탄 점심을 크게 먹습니다. 산 프레디아노의 <b>Trattoria I'Brindellone</b>(4.7)나 <b>Osteria dell'Enoteca</b>(4.7) 중 영업이 확인된 곳을 12월 초에 확정하세요.",
@@ -350,12 +356,6 @@
        "25일 영업 미확인"
       ]
      ]
-    },
-    {
-     "id": "i19",
-     "time": "12:30",
-     "text": "피사 도착 후 맥도날드",
-     "tags": []
     },
     {
      "id": "i1b",
@@ -2936,7 +2936,7 @@
    "html": "<ul class=\"plain\"> <li><b>네이버 블로그:</b> 조사 환경에서 blog.naver.com과 search.naver.com 접근이 막혀 직접 읽지 못했습니다. 한국어 후기는 트립스토어, 브런치, 클리앙, 디시, 디에디트, 다음, 야놀자, 트립닷컴, polle에서 가져왔고, 각 카드에 출처를 적었습니다. 카드의 '네이버 블로그 후기' 버튼으로 최신 후기를 확인하세요.</li> <li><b>구글 평점:</b> Wanderlog와 Restaurant Guru에 표시된 구글 지도 수치(2026년 10–11월)입니다. 실제 지도 앱 수치와 조금 다를 수 있습니다.</li> <li><b>공식 출처:</b> <a href=\"https://www.museivaticani.va\" target=\"_blank\" rel=\"noopener\">바티칸 박물관</a>, <a href=\"https://colosseo.it/en/visit/opening-times-and-tickets/\" target=\"_blank\" rel=\"noopener\">콜로세움 고고학 공원</a>, <a href=\"https://www.basilicasanmarco.it/\" target=\"_blank\" rel=\"noopener\">산마르코 대성당 요금표</a>, <a href=\"https://palazzoducale.visitmuve.it/en/visitor-information/\" target=\"_blank\" rel=\"noopener\">두칼레 궁전</a>, <a href=\"https://www.feelflorence.it/\" target=\"_blank\" rel=\"noopener\">피렌체 관광청 박물관 운영표(2026-06)</a>, <a href=\"https://www.feelflorence.it/sites/default/files/2025-12/Orari%20Natale%202025.pdf\" target=\"_blank\" rel=\"noopener\">피렌체 2025 성탄 운영표</a>, <a href=\"https://duomo.firenze.it/it/news/11347/chiusure-dei-monumenti-nel-periodo-natalizio\" target=\"_blank\" rel=\"noopener\">두오모 성탄 휴관 공지</a>, <a href=\"https://www.opapisa.it/en/tickets/a-few-words-of-advice-before-you-buy-your-ticket/\" target=\"_blank\" rel=\"noopener\">피사 사탑 이용 규정</a>, <a href=\"https://www.opapisa.it/en/opening-and-closing-time/action~month/exact_date~1-12-2026/\" target=\"_blank\" rel=\"noopener\">피사 2026년 12월 운영 달력</a>, <a href=\"https://www.museivaticani.va/content/dam/museivaticani/pdf/utilities/calendario_musei.pdf\" target=\"_blank\" rel=\"noopener\">바티칸 박물관 2026 달력</a>, <a href=\"https://www.basilicasanpietro.va/it/orari\" target=\"_blank\" rel=\"noopener\">성 베드로 대성당 시간</a>, <a href=\"https://www.fontanaditrevi.roma.it\" target=\"_blank\" rel=\"noopener\">트레비 분수</a>, <a href=\"https://actv.avmspa.it/sites/default/files/avm/navigazione/Actv_nav_linea_12.pdf\" target=\"_blank\" rel=\"noopener\">ACTV 12번 시간표</a>, <a href=\"https://www.trenitalia.com/en/services/leonardo-express.html\" target=\"_blank\" rel=\"noopener\">Leonardo Express</a>, <a href=\"https://www.adr.it/pax-fco-taxi\" target=\"_blank\" rel=\"noopener\">공항 택시 요금</a>, <a href=\"https://www.atac.roma.it/en/tickets-and-passes/tickets\" target=\"_blank\" rel=\"noopener\">ATAC 요금</a>, <a href=\"https://www.at-bus.it/en/ticket\" target=\"_blank\" rel=\"noopener\">피렌체 버스</a>, <a href=\"https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/entry-exit-system_en\" target=\"_blank\" rel=\"noopener\">EU EES</a>, <a href=\"https://overseas.mofa.go.kr/it-ko/brd/m_24772/view.do?seq=1330070\" target=\"_blank\" rel=\"noopener\">주이탈리아 대사관</a>.</li> <li><b>2026년 공식 정보가 없어 2025년 기준을 쓴 것:</b> 피렌체 성탄 운영시간(관광안내소 2025년 12/24–26 표), 두오모 성탄 전야 미사(2024년 23:00), 나보나 마켓, 베네치아 바포레토 요금, 곤돌라 요금, 베네치아 숙박세, 바티칸 박물관 가격(2024).</li> <li><b>피사:</b> 사탑 공식 가격표가 이미지라 읽지 못해서 €20은 그동안의 공시가와 여행 사이트 기준입니다. 12월과 12/26 공휴일 운영시간, 피렌체–피사 운임, LAM Rossa 요금도 여행 사이트 기준이라 결제 화면과 현지에서 확인하세요.</li> <li><b>평점 기준:</b> 식당·카페·젤라토는 구글 평점 4.6 이상, 리뷰 300개 이상인 곳만 남겼습니다. 수치는 Wanderlog·Restaurant Guru에 표시된 구글 값(2026년 11월)이라 지도 앱과 조금 다를 수 있습니다. 명소는 콘타리니 델 보볼로(4.5)와 무라노(4.5)를 뺐고 나머지는 모두 4.6 이상입니다.</li> <li><b>숙소:</b> HotelsCombined(로마·베네치아)와 KAYAK(피렌체) 집계 평점과 11월 샘플 가격입니다.</li> </ul>"
   }
  ],
- "updatedAt": 1796914638700,
+ "updatedAt": 1796914644756,
  "updatedBy": "YeonySon",
  "expenses": {
   "people": [
